@@ -1,0 +1,16 @@
+A simple adaptable queue manager
+
+## Create a new adapter
+
+Just implements three methods from `Corley\Queue\QueueInterface`
+
+```php
+public function send($queueName, $message, array $options);
+public function receive($queueName, array $options);
+public function delete($queueName, $receipt, array $options);
+```
+
+## Available Adapters
+
+ * AWS SQS (Simple Queue Service) - [https://github.com/wdalmut/queue-sqs](https://github.com/wdalmut/queue-sqs)
+ * Array (development/testing) - [https://github.com/wdalmut/queue-array](https://github.com/wdalmut/queue-array)
