@@ -22,7 +22,7 @@ $client = // create yourr AWS SqsClient instance {for v2 SqsClient::factory([...
 $sqs = new Corley\Queue\AWS\SQS($client);
 
 // create the manager
-$queue = new Corley\Queue\Queue("https://sqs.eu-west-1.amazonaws.com/your-account-id/your-queue-name", $sqs);
+$queue = new Corley\Queue\Queue(SQS_QUEUE_URL, $sqs);
 ```
 
 ## Compose with Dependency Injection (Symfony example)
