@@ -1,0 +1,1 @@
+This project is sponsored by [Corley SRL](http://corley.it) ![corley](http://corley.it/assets/images/corley-logo.png)
