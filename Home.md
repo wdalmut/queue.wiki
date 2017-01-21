@@ -4,6 +4,19 @@ A simple adaptable queue manager
 $queue = new Corley\Queue\Queue(YOUR_QUEUE_NAME, $adapter);
 ```
 
+## Getting started
+
+```php
+// send messages
+$queue->send("message");
+
+// receive messages
+list($receipt, $message) = $queue->receive();
+
+// remove a message
+$queue->delete($receipt);
+```
+
 ## Create a new adapter
 
 Just implements three methods from `Corley\Queue\QueueInterface`
