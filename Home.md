@@ -1,5 +1,9 @@
 A simple adaptable queue manager
 
+```php
+$queue = new Corley\Queue\Queue(YOUR_QUEUE_NAME, $adapter);
+```
+
 ## Create a new adapter
 
 Just implements three methods from `Corley\Queue\QueueInterface`
