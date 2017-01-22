@@ -1,4 +1,4 @@
-Typically i prefer encapsulation over extensions but if you want to pass around the `QueueInterface` in your application in order to drop-out the proxy whenever you want maybe extensions is more interesting
+Typically i prefer encapsulation over extensions but if you want to pass around the `Corley\Queue\Queue` in your application in order to drop-out the proxy whenever you want maybe extensions is more interesting
 
 ```php
 <?php
