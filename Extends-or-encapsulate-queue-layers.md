@@ -3,17 +3,16 @@ Typically i prefer encapsulation over extensions but if you want to pass around 
 ```php
 <?php
 use Corley\Queue\Queue;
-use Corley\Queue\QueueInterface;
 
 class MyService
 {
-    public function __construct(QueueInterface $queue) { }
+    public function __construct(Queue $queue) { }
     /** ... */
 }
 
-class QueueProxy extends Queue {} // valid as QueueInterface
+class QueueProxy extends Queue {} // valid as Queue object
 
-class QueueProxy // not a QueueInterface
+class QueueProxy // not a Queue object
 {
     public function __construct(Queue $queue) {}
 }
