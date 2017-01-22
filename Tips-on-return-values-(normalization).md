@@ -1,4 +1,4 @@
-# Tips on responses normalization
+## Tips on responses normalization
 
 The response normalization is delegated to the user, your can create a
 `QueueProxy` to normalize responses
@@ -31,7 +31,7 @@ public function receive($queueName, array $options)
 }
 ```
 
-# Tips on messages (`send` operation)
+## Tips on messages (`send` operation)
 
 Like responses normalization you can use the proxy also for the message
 normalization
