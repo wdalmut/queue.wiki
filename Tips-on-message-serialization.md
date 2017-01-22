@@ -3,7 +3,7 @@ As you know the `queue` project accepts only strings or string serializable obje
 ## Serializable objects example (__toString)
 
 ```php
-class Message
+class JsonMessage
 {
     private $payload;
 
@@ -16,10 +16,15 @@ class Message
     {
         return json_encode($this->payload);
     }
+
+    public static function decode($payload)
+    {
+        return [$payload[0], json_decode($payload[1], true)];
+    }
 }
 
-$message = new Message(["test" => "ok", "test2" => true]);
-$queue->send($message); // the message will be sent as {"test":"ok","test2":true}
+$queue->send(new JsonMessage(["test" => "ok", "test2" => true])); // the message will be sent as {"test":"ok","test2":true}
+list($receipt, $message) = JsonMessage::decode($queue->receive()); // message is decode as php array
 ```
 
 ## Use models and serializers
