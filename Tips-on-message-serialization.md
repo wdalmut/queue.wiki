@@ -66,3 +66,19 @@ class QueueProxy extends Queue
     }
 }
 ```
+
+If you have also a dependency injection container (like `symfony/dependency-injection`)
+
+```yml
+services:
+  app.queue:
+    class: Corley\Queue\QueueProxy
+    arguments:
+      - "%queue_create_items%"
+      - "@app.queue.adapter
+      - "@app.createItemCommand"
+      - "@serializer"
+   
+  app.createItemCommand:
+    class: AppBundle\Model\CreateItemCommand
+```
