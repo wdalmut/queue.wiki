@@ -19,7 +19,7 @@ class QueueProxy extends Queue
 ```
 
 Or if you have models you can use a serializer/deserializer (like
-`symfony/serializer`
+`symfony/serializer`)
 
 ```php
 public function receive($queueName, array $options)
