@@ -19,7 +19,7 @@ Now create your first queue connection
 $client = // create yourr AWS SqsClient instance {for v2 SqsClient::factory([...])};
 
 // create the adapter layer
-$sqs = new Corley\Queue\AWS\SQS($client);
+$sqs = new Corley\Queue\AWS\[V2|V3]\SQS($client);
 
 // create the manager
 $queue = new Corley\Queue\Queue(SQS_QUEUE_URL, $sqs);
@@ -41,7 +41,7 @@ services:
       - {"credentials": "@aws.credentials", "region": "%aws_region%", "version": "latest"}
 
   app.queue_adapter:
-    class: Corley\Queue\AWS\SQS
+    class: Corley\Queue\AWS\V3\SQS
     arguments: 
       - "@aws.sqs.client"
 
