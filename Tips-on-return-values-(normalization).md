@@ -27,7 +27,10 @@ public function receive($queueName, array $options)
     list($receipt, $message) = parent::receive($queuename, $options);
 
     // returns ["receiptId", ItemCreated{}]
-    return [$receipt, $this->serializer->deserialize($message, ItemCreated::class, 'json')];
+    return [
+        $receipt,
+        $this->serializer->deserialize($message, ItemCreated::class, 'json')
+    ];
 }
 ```
 
