@@ -66,7 +66,7 @@ class QueueProxy extends Queue
     {
         list($receipt, $message) = $this->receive($options);
 
-        $message = $this->serializer->deserialize($message, get_class($this->prototype), "json");
+        $message = $this->serializer->deserialize($message, $this->prototype, "json");
         return [$receipt, $message];
     }
 }
@@ -81,7 +81,7 @@ services:
     arguments:
       - "%queue_create_items%"
       - "@app.queue.adapter
-      - "@app.createItemCommand"
+      - "AppBundle\Event\CreateCommandItem"
       - "@serializer"
    
   app.createItemCommand:
