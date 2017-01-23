@@ -46,7 +46,7 @@ services:
     arguments: 
       - "@aws.sqs.client"
 
-  app.queue_example
+  app.queue_example:
     class: Corley\Queue\Queue
     arguments:
       - "%example_queue_uri%"
