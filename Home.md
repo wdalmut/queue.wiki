@@ -30,4 +30,6 @@ public function delete($queueName, $receipt, array $options);
 ## Available Adapters
 
  * AWS SQS (Simple Queue Service) - [https://github.com/wdalmut/queue-sqs](https://github.com/wdalmut/queue-sqs)
+ * RabbitMQ - [https://github.com/wdalmut/queue-rabbitmq](https://github.com/wdalmut/queue-rabbitmq)
+ * MySQL - [https://github.com/wdalmut/queue-mysql](https://github.com/wdalmut/queue-mysql)
  * Array (development/testing) - [https://github.com/wdalmut/queue-array](https://github.com/wdalmut/queue-array)
